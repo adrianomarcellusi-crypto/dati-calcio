@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29 14:27 UTC",
+ "aggiornato": "2026-11-30 17:15 UTC",
  "codice": "E2",
  "nome": "League One",
  "paese": "Inghilterra",
@@ -3045,6 +3045,210 @@
     "over25": 1.96,
     "pari": 3.33,
     "under25": 1.77
+   }
+  },
+  {
+   "casa": "Doncaster",
+   "data": "2026-11-26",
+   "fuori": "Huddersfield",
+   "gol": [
+    2,
+    3
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 4.67,
+    "fuori": 1.64,
+    "over25": 1.64,
+    "pari": 4.05,
+    "under25": 2.17
+   }
+  },
+  {
+   "casa": "Milton Keynes Dons",
+   "data": "2026-11-28",
+   "fuori": "Notts County",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 1.83,
+    "fuori": 3.91,
+    "over25": 1.72,
+    "pari": 3.69,
+    "under25": 2.03
+   }
+  },
+  {
+   "casa": "Peterboro",
+   "data": "2026-11-28",
+   "fuori": "Cambridge",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 2.18,
+    "fuori": 3.12,
+    "over25": 1.78,
+    "pari": 3.39,
+    "under25": 1.95
+   }
+  },
+  {
+   "casa": "AFC Wimbledon",
+   "data": "2026-11-28",
+   "fuori": "Barnsley",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 3.33,
+    "fuori": 1.95,
+    "over25": 1.5,
+    "pari": 3.84,
+    "under25": 2.46
+   }
+  },
+  {
+   "casa": "Bromley",
+   "data": "2026-11-28",
+   "fuori": "Burton",
+   "gol": [
+    0,
+    3
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.3,
+    "fuori": 2.84,
+    "over25": 1.72,
+    "pari": 3.48,
+    "under25": 2.03
+   }
+  },
+  {
+   "casa": "Leicester",
+   "data": "2026-11-28",
+   "fuori": "Mansfield",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.48,
+    "fuori": 5.26,
+    "over25": 1.37,
+    "pari": 4.71,
+    "under25": 2.95
+   }
+  },
+  {
+   "casa": "Luton",
+   "data": "2026-11-28",
+   "fuori": "Oxford",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.77,
+    "fuori": 3.98,
+    "over25": 1.55,
+    "pari": 3.85,
+    "under25": 2.33
+   }
+  },
+  {
+   "casa": "Sheffield Weds",
+   "data": "2026-11-28",
+   "fuori": "Reading",
+   "gol": [
+    1,
+    4
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.4,
+    "fuori": 2.64,
+    "over25": 1.63,
+    "pari": 3.59,
+    "under25": 2.17
+   }
+  },
+  {
+   "casa": "Stevenage",
+   "data": "2026-11-28",
+   "fuori": "Blackpool",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.76,
+    "fuori": 4.13,
+    "over25": 1.72,
+    "pari": 3.78,
+    "under25": 2.03
+   }
+  },
+  {
+   "casa": "Stockport",
+   "data": "2026-11-28",
+   "fuori": "Leyton Orient",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.35,
+    "fuori": 7.27,
+    "over25": 1.43,
+    "pari": 5.13,
+    "under25": 2.68
+   }
+  },
+  {
+   "casa": "Wigan",
+   "data": "2026-11-28",
+   "fuori": "Plymouth",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.78,
+    "fuori": 2.35,
+    "over25": 1.65,
+    "pari": 3.49,
+    "under25": 2.14
+   }
+  },
+  {
+   "casa": "Wycombe",
+   "data": "2026-11-28",
+   "fuori": "Bradford",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.38,
+    "fuori": 2.83,
+    "over25": 1.84,
+    "pari": 3.34,
+    "under25": 1.88
    }
   }
  ],

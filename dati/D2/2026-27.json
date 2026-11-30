@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29 14:27 UTC",
+ "aggiornato": "2026-11-30 17:15 UTC",
  "codice": "D2",
  "nome": "2. Bundesliga",
  "paese": "Germania",
@@ -1838,6 +1838,159 @@
     "over25": 1.66,
     "pari": 3.41,
     "under25": 2.09
+   }
+  },
+  {
+   "casa": "Bochum",
+   "data": "2026-11-27",
+   "fuori": "Darmstadt",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 1.59,
+    "fuori": 4.79,
+    "over25": 1.67,
+    "pari": 3.93,
+    "under25": 2.09
+   }
+  },
+  {
+   "casa": "Heidenheim",
+   "data": "2026-11-27",
+   "fuori": "Nurnberg",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 2.15,
+    "fuori": 2.82,
+    "over25": 1.42,
+    "pari": 3.69,
+    "under25": 2.68
+   }
+  },
+  {
+   "casa": "Dresden",
+   "data": "2026-11-28",
+   "fuori": "St Pauli",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "12:00",
+   "quote": {
+    "casa": 2.9,
+    "fuori": 2.2,
+    "over25": 1.62,
+    "pari": 3.47,
+    "under25": 2.16
+   }
+  },
+  {
+   "casa": "Hertha",
+   "data": "2026-11-28",
+   "fuori": "Karlsruhe",
+   "gol": [
+    4,
+    0
+   ],
+   "ora": "12:00",
+   "quote": {
+    "casa": 1.4,
+    "fuori": 6.14,
+    "over25": 1.38,
+    "pari": 4.81,
+    "under25": 2.81
+   }
+  },
+  {
+   "casa": "Holstein Kiel",
+   "data": "2026-11-28",
+   "fuori": "Kaiserslautern",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "12:00",
+   "quote": {
+    "casa": 2.41,
+    "fuori": 2.68,
+    "over25": 1.76,
+    "pari": 3.33,
+    "under25": 1.96
+   }
+  },
+  {
+   "casa": "Osnabruck",
+   "data": "2026-11-28",
+   "fuori": "Hannover",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 2.97,
+    "fuori": 2.19,
+    "over25": 1.7,
+    "pari": 3.37,
+    "under25": 2.03
+   }
+  },
+  {
+   "casa": "Braunschweig",
+   "data": "2026-11-29",
+   "fuori": "Wolfsburg",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 4.13,
+    "fuori": 1.66,
+    "over25": 1.43,
+    "pari": 4.07,
+    "under25": 2.64
+   }
+  },
+  {
+   "casa": "Greuther Furth",
+   "data": "2026-11-29",
+   "fuori": "Bielefeld",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 3.05,
+    "fuori": 2.21,
+    "over25": 1.92,
+    "pari": 3.25,
+    "under25": 1.79
+   }
+  },
+  {
+   "casa": "Magdeburg",
+   "data": "2026-11-29",
+   "fuori": "Cottbus",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 1.38,
+    "fuori": 6.29,
+    "over25": 1.36,
+    "pari": 4.98,
+    "under25": 2.92
    }
   }
  ],

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29 14:27 UTC",
+ "aggiornato": "2026-11-30 17:15 UTC",
  "codice": "I2",
  "nome": "Serie B",
  "paese": "Italia",
@@ -2212,6 +2212,159 @@
     "over25": 1.7,
     "pari": 3.29,
     "under25": 2.04
+   }
+  },
+  {
+   "casa": "Ascoli",
+   "data": "2026-11-28",
+   "fuori": "Virtus Entella",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 1.73,
+    "fuori": 4.56,
+    "over25": 1.93,
+    "pari": 3.46,
+    "under25": 1.79
+   }
+  },
+  {
+   "casa": "Carrarese",
+   "data": "2026-11-28",
+   "fuori": "Juve Stabia",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 1.75,
+    "fuori": 4.38,
+    "over25": 1.85,
+    "pari": 3.43,
+    "under25": 1.85
+   }
+  },
+  {
+   "casa": "Empoli",
+   "data": "2026-11-28",
+   "fuori": "Verona",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 3.7,
+    "fuori": 1.91,
+    "over25": 1.76,
+    "pari": 3.38,
+    "under25": 1.96
+   }
+  },
+  {
+   "casa": "Vicenza",
+   "data": "2026-11-28",
+   "fuori": "Cesena",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "16:15",
+   "quote": {
+    "casa": 2.53,
+    "fuori": 2.75,
+    "over25": 2.08,
+    "pari": 3.02,
+    "under25": 1.68
+   }
+  },
+  {
+   "casa": "Palermo",
+   "data": "2026-11-28",
+   "fuori": "Benevento",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "18:30",
+   "quote": {
+    "casa": 1.92,
+    "fuori": 3.59,
+    "over25": 1.71,
+    "pari": 3.43,
+    "under25": 2.03
+   }
+  },
+  {
+   "casa": "Modena",
+   "data": "2026-11-29",
+   "fuori": "Padova",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 1.5,
+    "fuori": 5.72,
+    "over25": 1.68,
+    "pari": 4.01,
+    "under25": 2.07
+   }
+  },
+  {
+   "casa": "Sudtirol",
+   "data": "2026-11-29",
+   "fuori": "Mantova",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 2.77,
+    "fuori": 2.42,
+    "over25": 1.79,
+    "pari": 3.16,
+    "under25": 1.93
+   }
+  },
+  {
+   "casa": "Sampdoria",
+   "data": "2026-11-29",
+   "fuori": "Cremonese",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "16:15",
+   "quote": {
+    "casa": 2.59,
+    "fuori": 2.68,
+    "over25": 2.08,
+    "pari": 3.0,
+    "under25": 1.67
+   }
+  },
+  {
+   "casa": "Arezzo",
+   "data": "2026-11-29",
+   "fuori": "Pisa",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "18:30",
+   "quote": {
+    "casa": 4.29,
+    "fuori": 1.82,
+    "over25": 2.14,
+    "pari": 3.23,
+    "under25": 1.64
    }
   }
  ],

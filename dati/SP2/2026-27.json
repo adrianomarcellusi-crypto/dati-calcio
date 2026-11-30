@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29 14:27 UTC",
+ "aggiornato": "2026-11-30 17:15 UTC",
  "codice": "SP2",
  "nome": "La Liga 2",
  "paese": "Spagna",
@@ -2756,6 +2756,176 @@
     "over25": 1.69,
     "pari": 3.56,
     "under25": 2.05
+   }
+  },
+  {
+   "casa": "Leganes",
+   "data": "2026-11-27",
+   "fuori": "Sabadell",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 2.35,
+    "fuori": 3.02,
+    "over25": 2.29,
+    "pari": 2.96,
+    "under25": 1.56
+   }
+  },
+  {
+   "casa": "Las Palmas",
+   "data": "2026-11-28",
+   "fuori": "Andorra",
+   "gol": [
+    4,
+    1
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 2.13,
+    "fuori": 3.06,
+    "over25": 1.68,
+    "pari": 3.39,
+    "under25": 2.07
+   }
+  },
+  {
+   "casa": "Albacete",
+   "data": "2026-11-28",
+   "fuori": "Tenerife",
+   "gol": [
+    4,
+    0
+   ],
+   "ora": "15:15",
+   "quote": {
+    "casa": 2.01,
+    "fuori": 3.57,
+    "over25": 2.15,
+    "pari": 3.13,
+    "under25": 1.64
+   }
+  },
+  {
+   "casa": "Eldense",
+   "data": "2026-11-28",
+   "fuori": "Girona",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "15:15",
+   "quote": {
+    "casa": 3.43,
+    "fuori": 2.05,
+    "over25": 2.14,
+    "pari": 3.18,
+    "under25": 1.64
+   }
+  },
+  {
+   "casa": "Eibar",
+   "data": "2026-11-28",
+   "fuori": "Burgos",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 1.79,
+    "fuori": 4.32,
+    "over25": 2.11,
+    "pari": 3.3,
+    "under25": 1.66
+   }
+  },
+  {
+   "casa": "Valladolid",
+   "data": "2026-11-28",
+   "fuori": "Sociedad B",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 1.72,
+    "fuori": 4.21,
+    "over25": 1.69,
+    "pari": 3.67,
+    "under25": 2.05
+   }
+  },
+  {
+   "casa": "Granada",
+   "data": "2026-11-29",
+   "fuori": "Ceuta",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 1.65,
+    "fuori": 4.59,
+    "over25": 1.78,
+    "pari": 3.72,
+    "under25": 1.95
+   }
+  },
+  {
+   "casa": "Mallorca",
+   "data": "2026-11-29",
+   "fuori": "Castellon",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "15:15",
+   "quote": {
+    "casa": 2.62,
+    "fuori": 2.53,
+    "over25": 1.91,
+    "pari": 3.17,
+    "under25": 1.81
+   }
+  },
+  {
+   "casa": "Cadiz",
+   "data": "2026-11-29",
+   "fuori": "Cordoba",
+   "gol": [
+    1,
+    3
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 3.18,
+    "fuori": 2.03,
+    "over25": 1.56,
+    "pari": 3.51,
+    "under25": 2.28
+   }
+  },
+  {
+   "casa": "Almeria",
+   "data": "2026-11-29",
+   "fuori": "Sp Gijon",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 1.57,
+    "fuori": 5.06,
+    "over25": 1.68,
+    "pari": 3.9,
+    "under25": 2.08
    }
   }
  ],

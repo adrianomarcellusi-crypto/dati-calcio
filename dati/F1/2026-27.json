@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29 14:27 UTC",
+ "aggiornato": "2026-11-30 17:15 UTC",
  "codice": "F1",
  "nome": "Ligue 1",
  "paese": "Francia",
@@ -1685,6 +1685,159 @@
     "over25": 1.54,
     "pari": 4.62,
     "under25": 2.37
+   }
+  },
+  {
+   "casa": "Brest",
+   "data": "2026-11-27",
+   "fuori": "Paris FC",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 3.13,
+    "fuori": 2.22,
+    "over25": 1.84,
+    "pari": 3.36,
+    "under25": 1.89
+   }
+  },
+  {
+   "casa": "Angers",
+   "data": "2026-11-28",
+   "fuori": "Lens",
+   "gol": [
+    2,
+    5
+   ],
+   "ora": "16:15",
+   "quote": {
+    "casa": 4.7,
+    "fuori": 1.68,
+    "over25": 1.71,
+    "pari": 3.89,
+    "under25": 2.06
+   }
+  },
+  {
+   "casa": "Le Havre",
+   "data": "2026-11-28",
+   "fuori": "Strasbourg",
+   "gol": [
+    1,
+    3
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 3.34,
+    "fuori": 2.06,
+    "over25": 1.66,
+    "pari": 3.55,
+    "under25": 2.14
+   }
+  },
+  {
+   "casa": "Le Mans",
+   "data": "2026-11-28",
+   "fuori": "Lille",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 3.46,
+    "fuori": 2.06,
+    "over25": 1.89,
+    "pari": 3.41,
+    "under25": 1.85
+   }
+  },
+  {
+   "casa": "Nice",
+   "data": "2026-11-28",
+   "fuori": "Troyes",
+   "gol": [
+    4,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.71,
+    "fuori": 4.53,
+    "over25": 1.69,
+    "pari": 3.85,
+    "under25": 2.09
+   }
+  },
+  {
+   "casa": "Paris SG",
+   "data": "2026-11-28",
+   "fuori": "Lorient",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.21,
+    "fuori": 11.97,
+    "over25": 1.49,
+    "pari": 6.44,
+    "under25": 2.52
+   }
+  },
+  {
+   "casa": "Auxerre",
+   "data": "2026-11-29",
+   "fuori": "Marseille",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 4.05,
+    "fuori": 1.81,
+    "over25": 1.7,
+    "pari": 3.71,
+    "under25": 2.08
+   }
+  },
+  {
+   "casa": "Toulouse",
+   "data": "2026-11-29",
+   "fuori": "Rennes",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "16:15",
+   "quote": {
+    "casa": 2.16,
+    "fuori": 3.01,
+    "over25": 1.53,
+    "pari": 3.68,
+    "under25": 2.41
+   }
+  },
+  {
+   "casa": "Lyon",
+   "data": "2026-11-29",
+   "fuori": "Monaco",
+   "gol": [
+    1,
+    3
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.27,
+    "fuori": 3.02,
+    "over25": 1.82,
+    "pari": 3.38,
+    "under25": 1.91
    }
   }
  ],
