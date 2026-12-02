@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30 17:15 UTC",
+ "aggiornato": "2026-12-02 00:07 UTC",
  "codice": "SP1",
  "nome": "La Liga",
  "paese": "Spagna",
@@ -2348,6 +2348,23 @@
     "over25": 1.66,
     "pari": 3.56,
     "under25": 2.15
+   }
+  },
+  {
+   "casa": "Espanol",
+   "data": "2026-11-30",
+   "fuori": "Getafe",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 2.04,
+    "fuori": 3.92,
+    "over25": 2.34,
+    "pari": 3.1,
+    "under25": 1.55
    }
   }
  ],

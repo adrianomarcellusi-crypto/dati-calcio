@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30 17:15 UTC",
+ "aggiornato": "2026-12-02 00:07 UTC",
  "codice": "I1",
  "nome": "Serie A",
  "paese": "Italia",
@@ -2178,6 +2178,40 @@
     "over25": 1.87,
     "pari": 3.47,
     "under25": 1.88
+   }
+  },
+  {
+   "casa": "Lecce",
+   "data": "2026-11-30",
+   "fuori": "Atalanta",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 4.15,
+    "fuori": 1.74,
+    "over25": 1.44,
+    "pari": 4.06,
+    "under25": 2.68
+   }
+  },
+  {
+   "casa": "Cagliari",
+   "data": "2026-11-30",
+   "fuori": "Milan",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 4.74,
+    "fuori": 1.71,
+    "over25": 1.77,
+    "pari": 3.76,
+    "under25": 1.99
    }
   }
  ],
