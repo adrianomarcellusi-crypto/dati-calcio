@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03 05:25 UTC",
+ "aggiornato": "2026-12-04 06:12 UTC",
  "codice": "E0",
  "nome": "Premier League",
  "paese": "Inghilterra",
@@ -2042,6 +2042,159 @@
     "over25": 1.61,
     "pari": 3.71,
     "under25": 2.24
+   }
+  },
+  {
+   "casa": "Coventry",
+   "data": "2026-12-01",
+   "fuori": "Ipswich",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 2.31,
+    "fuori": 2.92,
+    "over25": 1.65,
+    "pari": 3.5,
+    "under25": 2.15
+   }
+  },
+  {
+   "casa": "Chelsea",
+   "data": "2026-12-02",
+   "fuori": "Crystal Palace",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 1.63,
+    "fuori": 4.65,
+    "over25": 1.49,
+    "pari": 4.29,
+    "under25": 2.54
+   }
+  },
+  {
+   "casa": "Hull",
+   "data": "2026-12-02",
+   "fuori": "Nott'm Forest",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 4.31,
+    "fuori": 1.82,
+    "over25": 1.96,
+    "pari": 3.57,
+    "under25": 1.79
+   }
+  },
+  {
+   "casa": "Liverpool",
+   "data": "2026-12-02",
+   "fuori": "Sunderland",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 1.31,
+    "fuori": 8.93,
+    "over25": 1.57,
+    "pari": 5.51,
+    "under25": 2.31
+   }
+  },
+  {
+   "casa": "Man City",
+   "data": "2026-12-02",
+   "fuori": "Leeds",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 1.53,
+    "fuori": 5.58,
+    "over25": 1.63,
+    "pari": 4.37,
+    "under25": 2.19
+   }
+  },
+  {
+   "casa": "Aston Villa",
+   "data": "2026-12-02",
+   "fuori": "Everton",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "20:15",
+   "quote": {
+    "casa": 1.88,
+    "fuori": 3.9,
+    "over25": 1.78,
+    "pari": 3.67,
+    "under25": 1.96
+   }
+  },
+  {
+   "casa": "Bournemouth",
+   "data": "2026-12-02",
+   "fuori": "Brighton",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "20:15",
+   "quote": {
+    "casa": 2.38,
+    "fuori": 2.86,
+    "over25": 1.71,
+    "pari": 3.45,
+    "under25": 2.06
+   }
+  },
+  {
+   "casa": "Brentford",
+   "data": "2026-12-02",
+   "fuori": "Arsenal",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:15",
+   "quote": {
+    "casa": 3.55,
+    "fuori": 2.01,
+    "over25": 1.71,
+    "pari": 3.57,
+    "under25": 2.06
+   }
+  },
+  {
+   "casa": "Newcastle",
+   "data": "2026-12-02",
+   "fuori": "Man United",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "20:15",
+   "quote": {
+    "casa": 2.34,
+    "fuori": 2.75,
+    "over25": 1.54,
+    "pari": 3.71,
+    "under25": 2.39
    }
   }
  ],
