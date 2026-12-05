@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04 06:12 UTC",
+ "aggiornato": "2026-12-05 14:36 UTC",
  "codice": "E0",
  "nome": "Premier League",
  "paese": "Inghilterra",
@@ -2195,6 +2195,23 @@
     "over25": 1.54,
     "pari": 3.71,
     "under25": 2.39
+   }
+  },
+  {
+   "casa": "Tottenham",
+   "data": "2026-12-03",
+   "fuori": "Fulham",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 1.88,
+    "fuori": 4.15,
+    "over25": 1.98,
+    "pari": 3.48,
+    "under25": 1.77
    }
   }
  ],
