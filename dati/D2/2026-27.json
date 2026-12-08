@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07 17:23 UTC",
+ "aggiornato": "2026-12-08 16:58 UTC",
  "codice": "D2",
  "nome": "2. Bundesliga",
  "paese": "Germania",
@@ -1991,6 +1991,159 @@
     "over25": 1.36,
     "pari": 4.98,
     "under25": 2.92
+   }
+  },
+  {
+   "casa": "Bielefeld",
+   "data": "2026-12-04",
+   "fuori": "Dresden",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 1.68,
+    "fuori": 4.5,
+    "over25": 1.74,
+    "pari": 3.74,
+    "under25": 1.98
+   }
+  },
+  {
+   "casa": "Cottbus",
+   "data": "2026-12-04",
+   "fuori": "Osnabruck",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 2.53,
+    "fuori": 2.44,
+    "over25": 1.56,
+    "pari": 3.52,
+    "under25": 2.29
+   }
+  },
+  {
+   "casa": "Kaiserslautern",
+   "data": "2026-12-05",
+   "fuori": "Greuther Furth",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "12:00",
+   "quote": {
+    "casa": 1.88,
+    "fuori": 3.61,
+    "over25": 1.66,
+    "pari": 3.58,
+    "under25": 2.1
+   }
+  },
+  {
+   "casa": "Karlsruhe",
+   "data": "2026-12-05",
+   "fuori": "Holstein Kiel",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "12:00",
+   "quote": {
+    "casa": 2.51,
+    "fuori": 2.49,
+    "over25": 1.62,
+    "pari": 3.45,
+    "under25": 2.17
+   }
+  },
+  {
+   "casa": "Nurnberg",
+   "data": "2026-12-05",
+   "fuori": "Bochum",
+   "gol": [
+    1,
+    3
+   ],
+   "ora": "12:00",
+   "quote": {
+    "casa": 2.02,
+    "fuori": 3.22,
+    "over25": 1.64,
+    "pari": 3.52,
+    "under25": 2.14
+   }
+  },
+  {
+   "casa": "Hannover",
+   "data": "2026-12-05",
+   "fuori": "Hertha",
+   "gol": [
+    3,
+    3
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 3.04,
+    "fuori": 2.07,
+    "over25": 1.52,
+    "pari": 3.59,
+    "under25": 2.38
+   }
+  },
+  {
+   "casa": "Darmstadt",
+   "data": "2026-12-06",
+   "fuori": "Braunschweig",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 2.31,
+    "fuori": 2.79,
+    "over25": 1.75,
+    "pari": 3.36,
+    "under25": 1.97
+   }
+  },
+  {
+   "casa": "St Pauli",
+   "data": "2026-12-06",
+   "fuori": "Heidenheim",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 1.82,
+    "fuori": 3.7,
+    "over25": 1.53,
+    "pari": 3.71,
+    "under25": 2.37
+   }
+  },
+  {
+   "casa": "Wolfsburg",
+   "data": "2026-12-06",
+   "fuori": "Magdeburg",
+   "gol": [
+    0,
+    3
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 1.83,
+    "fuori": 3.52,
+    "over25": 1.43,
+    "pari": 3.84,
+    "under25": 2.65
    }
   }
  ],

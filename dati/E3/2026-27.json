@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07 17:23 UTC",
+ "aggiornato": "2026-12-08 16:58 UTC",
  "codice": "E3",
  "nome": "League Two",
  "paese": "Inghilterra",
@@ -3589,6 +3589,40 @@
     "over25": 1.8,
     "pari": 3.54,
     "under25": 1.92
+   }
+  },
+  {
+   "casa": "Tranmere",
+   "data": "2026-12-05",
+   "fuori": "Salford",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.57,
+    "fuori": 2.5,
+    "over25": 1.68,
+    "pari": 3.47,
+    "under25": 2.08
+   }
+  },
+  {
+   "casa": "Walsall",
+   "data": "2026-12-05",
+   "fuori": "Crawley Town",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.61,
+    "fuori": 4.59,
+    "over25": 1.52,
+    "pari": 4.18,
+    "under25": 2.39
    }
   }
  ],
