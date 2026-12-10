@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09 19:13 UTC",
+ "aggiornato": "2026-12-10 21:10 UTC",
  "codice": "E1",
  "nome": "Championship",
  "paese": "Inghilterra",
@@ -3878,6 +3878,210 @@
     "over25": 1.61,
     "pari": 3.96,
     "under25": 2.23
+   }
+  },
+  {
+   "casa": "Blackburn",
+   "data": "2026-12-08",
+   "fuori": "Norwich",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 3.59,
+    "fuori": 1.94,
+    "over25": 1.67,
+    "pari": 3.65,
+    "under25": 2.13
+   }
+  },
+  {
+   "casa": "Millwall",
+   "data": "2026-12-08",
+   "fuori": "Sheffield United",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.42,
+    "fuori": 2.88,
+    "over25": 1.91,
+    "pari": 3.26,
+    "under25": 1.83
+   }
+  },
+  {
+   "casa": "QPR",
+   "data": "2026-12-08",
+   "fuori": "Wolves",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 3.34,
+    "fuori": 2.09,
+    "over25": 1.75,
+    "pari": 3.46,
+    "under25": 2.01
+   }
+  },
+  {
+   "casa": "Swansea",
+   "data": "2026-12-08",
+   "fuori": "Bolton",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.6,
+    "fuori": 4.92,
+    "over25": 1.62,
+    "pari": 4.15,
+    "under25": 2.22
+   }
+  },
+  {
+   "casa": "West Brom",
+   "data": "2026-12-08",
+   "fuori": "Cardiff",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.53,
+    "fuori": 5.35,
+    "over25": 1.47,
+    "pari": 4.43,
+    "under25": 2.58
+   }
+  },
+  {
+   "casa": "Wrexham",
+   "data": "2026-12-08",
+   "fuori": "Charlton",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.67,
+    "fuori": 5.27,
+    "over25": 2.17,
+    "pari": 3.6,
+    "under25": 1.64
+   }
+  },
+  {
+   "casa": "Birmingham",
+   "data": "2026-12-08",
+   "fuori": "Watford",
+   "gol": [
+    3,
+    3
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 1.48,
+    "fuori": 6.08,
+    "over25": 1.68,
+    "pari": 4.39,
+    "under25": 2.12
+   }
+  },
+  {
+   "casa": "West Ham",
+   "data": "2026-12-08",
+   "fuori": "Middlesbrough",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 2.37,
+    "fuori": 2.78,
+    "over25": 1.62,
+    "pari": 3.5,
+    "under25": 2.21
+   }
+  },
+  {
+   "casa": "Derby",
+   "data": "2026-12-09",
+   "fuori": "Bristol City",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.41,
+    "fuori": 3.0,
+    "over25": 2.12,
+    "pari": 3.13,
+    "under25": 1.67
+   }
+  },
+  {
+   "casa": "Lincoln",
+   "data": "2026-12-09",
+   "fuori": "Stoke",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 3.31,
+    "fuori": 2.17,
+    "over25": 2.09,
+    "pari": 3.27,
+    "under25": 1.7
+   }
+  },
+  {
+   "casa": "Preston",
+   "data": "2026-12-09",
+   "fuori": "Portsmouth",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.77,
+    "fuori": 2.57,
+    "over25": 2.14,
+    "pari": 3.15,
+    "under25": 1.66
+   }
+  },
+  {
+   "casa": "Southampton",
+   "data": "2026-12-09",
+   "fuori": "Burnley",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 1.72,
+    "fuori": 4.23,
+    "over25": 1.53,
+    "pari": 4.04,
+    "under25": 2.4
    }
   }
  ],

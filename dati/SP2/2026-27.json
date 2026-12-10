@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09 19:13 UTC",
+ "aggiornato": "2026-12-10 21:10 UTC",
  "codice": "SP2",
  "nome": "La Liga 2",
  "paese": "Spagna",
@@ -3130,6 +3130,57 @@
     "over25": 1.42,
     "pari": 4.05,
     "under25": 2.71
+   }
+  },
+  {
+   "casa": "Andorra",
+   "data": "2026-12-09",
+   "fuori": "Mallorca",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 2.18,
+    "fuori": 3.2,
+    "over25": 2.11,
+    "pari": 3.13,
+    "under25": 1.66
+   }
+  },
+  {
+   "casa": "Castellon",
+   "data": "2026-12-09",
+   "fuori": "Eibar",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 1.53,
+    "fuori": 5.16,
+    "over25": 1.63,
+    "pari": 4.08,
+    "under25": 2.16
+   }
+  },
+  {
+   "casa": "Granada",
+   "data": "2026-12-09",
+   "fuori": "Tenerife",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 2.08,
+    "fuori": 3.51,
+    "over25": 2.27,
+    "pari": 3.08,
+    "under25": 1.56
    }
   }
  ],
