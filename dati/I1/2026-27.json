@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "I1",
  "nome": "Serie A",
  "paese": "Italia",
@@ -2382,6 +2382,176 @@
     "over25": 1.86,
     "pari": 3.74,
     "under25": 1.89
+   }
+  },
+  {
+   "casa": "Udinese",
+   "data": "2026-12-11",
+   "fuori": "Frosinone",
+   "gol": [
+    2,
+    3
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.79,
+    "fuori": 2.35,
+    "over25": 1.58,
+    "pari": 3.6,
+    "under25": 2.29
+   }
+  },
+  {
+   "casa": "Cagliari",
+   "data": "2026-12-12",
+   "fuori": "Venezia",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 2.84,
+    "fuori": 2.55,
+    "over25": 2.04,
+    "pari": 3.12,
+    "under25": 1.73
+   }
+  },
+  {
+   "casa": "Lecce",
+   "data": "2026-12-12",
+   "fuori": "Sassuolo",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "17:00",
+   "quote": {
+    "casa": 2.66,
+    "fuori": 2.61,
+    "over25": 1.84,
+    "pari": 3.3,
+    "under25": 1.9
+   }
+  },
+  {
+   "casa": "Como",
+   "data": "2026-12-12",
+   "fuori": "Bologna",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.63,
+    "fuori": 5.36,
+    "over25": 1.79,
+    "pari": 3.87,
+    "under25": 1.95
+   }
+  },
+  {
+   "casa": "Lazio",
+   "data": "2026-12-13",
+   "fuori": "Roma",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "11:30",
+   "quote": {
+    "casa": 3.22,
+    "fuori": 2.15,
+    "over25": 1.56,
+    "pari": 3.49,
+    "under25": 2.33
+   }
+  },
+  {
+   "casa": "Inter",
+   "data": "2026-12-13",
+   "fuori": "Torino",
+   "gol": [
+    3,
+    3
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 1.27,
+    "fuori": 9.55,
+    "over25": 1.44,
+    "pari": 6.05,
+    "under25": 2.67
+   }
+  },
+  {
+   "casa": "Parma",
+   "data": "2026-12-13",
+   "fuori": "Fiorentina",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "17:00",
+   "quote": {
+    "casa": 5.11,
+    "fuori": 1.66,
+    "over25": 1.82,
+    "pari": 3.78,
+    "under25": 1.92
+   }
+  },
+  {
+   "casa": "Napoli",
+   "data": "2026-12-13",
+   "fuori": "Milan",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.23,
+    "fuori": 3.12,
+    "over25": 1.71,
+    "pari": 3.43,
+    "under25": 2.08
+   }
+  },
+  {
+   "casa": "Atalanta",
+   "data": "2026-12-14",
+   "fuori": "Genoa",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 1.74,
+    "fuori": 4.32,
+    "over25": 1.63,
+    "pari": 3.89,
+    "under25": 2.2
+   }
+  },
+  {
+   "casa": "Juventus",
+   "data": "2026-12-14",
+   "fuori": "Monza",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.39,
+    "fuori": 7.32,
+    "over25": 1.63,
+    "pari": 4.78,
+    "under25": 2.22
    }
   }
  ],

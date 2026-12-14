@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "B1",
  "nome": "Pro League",
  "paese": "Belgio",
@@ -1991,6 +1991,159 @@
     "over25": 1.74,
     "pari": 4.45,
     "under25": 1.99
+   }
+  },
+  {
+   "casa": "Genk",
+   "data": "2026-12-11",
+   "fuori": "Oud-Heverlee Leuven",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.53,
+    "fuori": 5.22,
+    "over25": 1.57,
+    "pari": 4.23,
+    "under25": 2.28
+   }
+  },
+  {
+   "casa": "Kortrijk",
+   "data": "2026-12-12",
+   "fuori": "Lommel SK",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.02,
+    "fuori": 3.27,
+    "over25": 1.61,
+    "pari": 3.56,
+    "under25": 2.21
+   }
+  },
+  {
+   "casa": "RAAL La Louviere",
+   "data": "2026-12-12",
+   "fuori": "Antwerp",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "17:15",
+   "quote": {
+    "casa": 2.28,
+    "fuori": 3.01,
+    "over25": 2.0,
+    "pari": 3.25,
+    "under25": 1.74
+   }
+  },
+  {
+   "casa": "Beveren",
+   "data": "2026-12-12",
+   "fuori": "Cercle Brugge",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.18,
+    "fuori": 2.97,
+    "over25": 1.62,
+    "pari": 3.53,
+    "under25": 2.19
+   }
+  },
+  {
+   "casa": "Waregem",
+   "data": "2026-12-12",
+   "fuori": "Standard",
+   "gol": [
+    4,
+    2
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.36,
+    "fuori": 2.81,
+    "over25": 1.81,
+    "pari": 3.34,
+    "under25": 1.92
+   }
+  },
+  {
+   "casa": "Anderlecht",
+   "data": "2026-12-13",
+   "fuori": "Charleroi",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 1.91,
+    "fuori": 3.67,
+    "over25": 1.71,
+    "pari": 3.56,
+    "under25": 2.04
+   }
+  },
+  {
+   "casa": "Club Brugge",
+   "data": "2026-12-13",
+   "fuori": "Westerlo",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.16,
+    "fuori": 11.38,
+    "over25": 1.18,
+    "pari": 8.04,
+    "under25": 4.48
+   }
+  },
+  {
+   "casa": "Mechelen",
+   "data": "2026-12-13",
+   "fuori": "St. Gilloise",
+   "gol": [
+    0,
+    4
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 6.56,
+    "fuori": 1.4,
+    "over25": 1.56,
+    "pari": 4.73,
+    "under25": 2.31
+   }
+  },
+  {
+   "casa": "Gent",
+   "data": "2026-12-13",
+   "fuori": "St Truiden",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "18:15",
+   "quote": {
+    "casa": 2.36,
+    "fuori": 2.74,
+    "over25": 1.64,
+    "pari": 3.45,
+    "under25": 2.16
    }
   }
  ],

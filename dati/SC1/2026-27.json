@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "SC1",
  "nome": "Championship",
  "paese": "Scozia",
@@ -1413,6 +1413,91 @@
     "over25": 2.11,
     "pari": 3.11,
     "under25": 1.65
+   }
+  },
+  {
+   "casa": "Arbroath",
+   "data": "2026-12-11",
+   "fuori": "Partick",
+   "gol": [
+    1,
+    4
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 5.84,
+    "fuori": 1.48,
+    "over25": 1.8,
+    "pari": 3.9,
+    "under25": 1.91
+   }
+  },
+  {
+   "casa": "Ayr",
+   "data": "2026-12-12",
+   "fuori": "Livingston",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 3.83,
+    "fuori": 1.84,
+    "over25": 1.91,
+    "pari": 3.35,
+    "under25": 1.8
+   }
+  },
+  {
+   "casa": "Dunfermline",
+   "data": "2026-12-12",
+   "fuori": "Stenhousemuir",
+   "gol": [
+    6,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.29,
+    "fuori": 8.22,
+    "over25": 1.65,
+    "pari": 4.88,
+    "under25": 2.11
+   }
+  },
+  {
+   "casa": "Inverness C",
+   "data": "2026-12-12",
+   "fuori": "Queens Park",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.25,
+    "fuori": 9.14,
+    "over25": 1.62,
+    "pari": 5.15,
+    "under25": 2.16
+   }
+  },
+  {
+   "casa": "Raith Rvs",
+   "data": "2026-12-12",
+   "fuori": "Morton",
+   "gol": [
+    2,
+    3
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.51,
+    "fuori": 5.64,
+    "over25": 1.95,
+    "pari": 3.83,
+    "under25": 1.76
    }
   }
  ],

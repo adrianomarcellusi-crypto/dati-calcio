@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "N1",
  "nome": "Eredivisie",
  "paese": "Olanda",
@@ -2280,6 +2280,142 @@
     "over25": 1.38,
     "pari": 4.34,
     "under25": 2.88
+   }
+  },
+  {
+   "casa": "Utrecht",
+   "data": "2026-12-12",
+   "fuori": "For Sittard",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "15:30",
+   "quote": {
+    "casa": 1.67,
+    "fuori": 4.47,
+    "over25": 1.55,
+    "pari": 4.01,
+    "under25": 2.33
+   }
+  },
+  {
+   "casa": "Heerenveen",
+   "data": "2026-12-12",
+   "fuori": "Go Ahead Eagles",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "17:45",
+   "quote": {
+    "casa": 1.6,
+    "fuori": 4.62,
+    "over25": 1.4,
+    "pari": 4.32,
+    "under25": 2.79
+   }
+  },
+  {
+   "casa": "Zwolle",
+   "data": "2026-12-12",
+   "fuori": "Excelsior",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 2.31,
+    "fuori": 2.91,
+    "over25": 1.74,
+    "pari": 3.36,
+    "under25": 2.01
+   }
+  },
+  {
+   "casa": "PSV Eindhoven",
+   "data": "2026-12-13",
+   "fuori": "Telstar",
+   "gol": [
+    4,
+    1
+   ],
+   "ora": "11:15",
+   "quote": {
+    "casa": 1.14,
+    "fuori": 13.0,
+    "over25": 1.18,
+    "pari": 8.6,
+    "under25": 4.45
+   }
+  },
+  {
+   "casa": "Groningen",
+   "data": "2026-12-13",
+   "fuori": "Feyenoord",
+   "gol": [
+    6,
+    5
+   ],
+   "ora": "13:30",
+   "quote": {
+    "casa": 3.38,
+    "fuori": 1.91,
+    "over25": 1.39,
+    "pari": 3.9,
+    "under25": 2.81
+   }
+  },
+  {
+   "casa": "Willem II",
+   "data": "2026-12-13",
+   "fuori": "Den Haag",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "13:30",
+   "quote": {
+    "casa": 3.04,
+    "fuori": 2.18,
+    "over25": 1.62,
+    "pari": 3.53,
+    "under25": 2.19
+   }
+  },
+  {
+   "casa": "AZ Alkmaar",
+   "data": "2026-12-13",
+   "fuori": "Nijmegen",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "15:45",
+   "quote": {
+    "casa": 1.55,
+    "fuori": 4.97,
+    "over25": 1.41,
+    "pari": 4.39,
+    "under25": 2.75
+   }
+  },
+  {
+   "casa": "Ajax",
+   "data": "2026-12-13",
+   "fuori": "Cambuur",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 1.26,
+    "fuori": 8.1,
+    "over25": 1.21,
+    "pari": 6.31,
+    "under25": 4.04
    }
   }
  ],

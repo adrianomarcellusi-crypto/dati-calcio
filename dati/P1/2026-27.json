@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "P1",
  "nome": "Primeira Liga",
  "paese": "Portogallo",
@@ -1974,6 +1974,159 @@
     "over25": 2.2,
     "pari": 3.19,
     "under25": 1.62
+   }
+  },
+  {
+   "casa": "Academico Viseu",
+   "data": "2026-12-11",
+   "fuori": "Arouca",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:15",
+   "quote": {
+    "casa": 2.78,
+    "fuori": 2.47,
+    "over25": 1.96,
+    "pari": 3.21,
+    "under25": 1.77
+   }
+  },
+  {
+   "casa": "Estoril",
+   "data": "2026-12-12",
+   "fuori": "Santa Clara",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "15:30",
+   "quote": {
+    "casa": 2.74,
+    "fuori": 2.48,
+    "over25": 1.96,
+    "pari": 3.23,
+    "under25": 1.77
+   }
+  },
+  {
+   "casa": "Maritimo",
+   "data": "2026-12-12",
+   "fuori": "Rio Ave",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "18:00",
+   "quote": {
+    "casa": 2.07,
+    "fuori": 3.46,
+    "over25": 2.03,
+    "pari": 3.27,
+    "under25": 1.72
+   }
+  },
+  {
+   "casa": "Gil Vicente",
+   "data": "2026-12-12",
+   "fuori": "Sp Lisbon",
+   "gol": [
+    0,
+    4
+   ],
+   "ora": "20:30",
+   "quote": {
+    "casa": 4.44,
+    "fuori": 1.72,
+    "over25": 1.84,
+    "pari": 3.69,
+    "under25": 1.89
+   }
+  },
+  {
+   "casa": "Casa Pia",
+   "data": "2026-12-13",
+   "fuori": "Nacional",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "15:30",
+   "quote": {
+    "casa": 2.11,
+    "fuori": 3.48,
+    "over25": 2.17,
+    "pari": 3.19,
+    "under25": 1.64
+   }
+  },
+  {
+   "casa": "Moreirense",
+   "data": "2026-12-13",
+   "fuori": "Famalicao",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "15:30",
+   "quote": {
+    "casa": 2.85,
+    "fuori": 2.57,
+    "over25": 2.29,
+    "pari": 2.97,
+    "under25": 1.57
+   }
+  },
+  {
+   "casa": "Guimaraes",
+   "data": "2026-12-13",
+   "fuori": "Alverca",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "18:00",
+   "quote": {
+    "casa": 1.98,
+    "fuori": 3.59,
+    "over25": 1.85,
+    "pari": 3.44,
+    "under25": 1.87
+   }
+  },
+  {
+   "casa": "Porto",
+   "data": "2026-12-13",
+   "fuori": "Estrela",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "20:30",
+   "quote": {
+    "casa": 1.15,
+    "fuori": 14.78,
+    "over25": 1.48,
+    "pari": 7.33,
+    "under25": 2.5
+   }
+  },
+  {
+   "casa": "Benfica",
+   "data": "2026-12-14",
+   "fuori": "Sp Braga",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "20:15",
+   "quote": {
+    "casa": 1.35,
+    "fuori": 7.45,
+    "over25": 1.48,
+    "pari": 5.01,
+    "under25": 2.51
    }
   }
  ],

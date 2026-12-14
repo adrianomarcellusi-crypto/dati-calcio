@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "F2",
  "nome": "Ligue 2",
  "paese": "Francia",
@@ -2144,6 +2144,159 @@
     "over25": 1.64,
     "pari": 3.38,
     "under25": 2.13
+   }
+  },
+  {
+   "casa": "Boulogne",
+   "data": "2026-12-11",
+   "fuori": "Rodez",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 2.17,
+    "fuori": 3.08,
+    "over25": 1.89,
+    "pari": 3.22,
+    "under25": 1.82
+   }
+  },
+  {
+   "casa": "Guingamp",
+   "data": "2026-12-11",
+   "fuori": "Dijon",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 2.29,
+    "fuori": 2.77,
+    "over25": 1.63,
+    "pari": 3.36,
+    "under25": 2.16
+   }
+  },
+  {
+   "casa": "Laval",
+   "data": "2026-12-11",
+   "fuori": "Dunkerque",
+   "gol": [
+    2,
+    4
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 2.36,
+    "fuori": 2.76,
+    "over25": 1.83,
+    "pari": 3.23,
+    "under25": 1.89
+   }
+  },
+  {
+   "casa": "Nancy",
+   "data": "2026-12-11",
+   "fuori": "Clermont",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 1.42,
+    "fuori": 7.16,
+    "over25": 1.97,
+    "pari": 3.97,
+    "under25": 1.75
+   }
+  },
+  {
+   "casa": "Nantes",
+   "data": "2026-12-11",
+   "fuori": "Annecy",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 1.57,
+    "fuori": 5.12,
+    "over25": 1.74,
+    "pari": 3.83,
+    "under25": 1.98
+   }
+  },
+  {
+   "casa": "Pau FC",
+   "data": "2026-12-12",
+   "fuori": "St Etienne",
+   "gol": [
+    3,
+    3
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 3.98,
+    "fuori": 1.83,
+    "over25": 1.93,
+    "pari": 3.4,
+    "under25": 1.79
+   }
+  },
+  {
+   "casa": "Red Star",
+   "data": "2026-12-12",
+   "fuori": "Grenoble",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 1.63,
+    "fuori": 4.82,
+    "over25": 1.85,
+    "pari": 3.67,
+    "under25": 1.86
+   }
+  },
+  {
+   "casa": "Metz",
+   "data": "2026-12-12",
+   "fuori": "Reims",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 2.57,
+    "fuori": 2.48,
+    "over25": 1.77,
+    "pari": 3.3,
+    "under25": 1.96
+   }
+  },
+  {
+   "casa": "Sochaux",
+   "data": "2026-12-14",
+   "fuori": "Montpellier",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 3.89,
+    "fuori": 1.89,
+    "over25": 2.07,
+    "pari": 3.23,
+    "under25": 1.67
    }
   }
  ],

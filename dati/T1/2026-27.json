@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "T1",
  "nome": "Super Lig",
  "paese": "Turchia",
@@ -2144,6 +2144,159 @@
     "over25": 1.81,
     "pari": 3.29,
     "under25": 1.92
+   }
+  },
+  {
+   "casa": "Corum",
+   "data": "2026-12-11",
+   "fuori": "Amedspor",
+   "gol": [
+    0,
+    4
+   ],
+   "ora": "17:00",
+   "quote": {
+    "casa": 2.42,
+    "fuori": 2.71,
+    "over25": 1.8,
+    "pari": 3.31,
+    "under25": 1.93
+   }
+  },
+  {
+   "casa": "Erzurumspor",
+   "data": "2026-12-12",
+   "fuori": "Kasimpasa",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "10:30",
+   "quote": {
+    "casa": 2.34,
+    "fuori": 2.86,
+    "over25": 1.89,
+    "pari": 3.26,
+    "under25": 1.83
+   }
+  },
+  {
+   "casa": "Alanyaspor",
+   "data": "2026-12-12",
+   "fuori": "Samsunspor",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 2.44,
+    "fuori": 2.64,
+    "over25": 1.74,
+    "pari": 3.37,
+    "under25": 2.0
+   }
+  },
+  {
+   "casa": "Eyupspor",
+   "data": "2026-12-12",
+   "fuori": "Galatasaray",
+   "gol": [
+    0,
+    4
+   ],
+   "ora": "16:00",
+   "quote": {
+    "casa": 15.41,
+    "fuori": 1.11,
+    "over25": 1.3,
+    "pari": 8.45,
+    "under25": 3.33
+   }
+  },
+  {
+   "casa": "Kocaelispor",
+   "data": "2026-12-13",
+   "fuori": "Genclerbirligi",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "10:30",
+   "quote": {
+    "casa": 1.79,
+    "fuori": 4.21,
+    "over25": 1.92,
+    "pari": 3.47,
+    "under25": 1.8
+   }
+  },
+  {
+   "casa": "Goztep",
+   "data": "2026-12-13",
+   "fuori": "Konyaspor",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 1.8,
+    "fuori": 4.19,
+    "over25": 1.92,
+    "pari": 3.43,
+    "under25": 1.8
+   }
+  },
+  {
+   "casa": "Rizespor",
+   "data": "2026-12-13",
+   "fuori": "Buyuksehyr",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 2.08,
+    "fuori": 2.94,
+    "over25": 1.39,
+    "pari": 3.78,
+    "under25": 2.81
+   }
+  },
+  {
+   "casa": "Fenerbahce",
+   "data": "2026-12-13",
+   "fuori": "Trabzonspor",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "16:00",
+   "quote": {
+    "casa": 1.73,
+    "fuori": 3.95,
+    "over25": 1.45,
+    "pari": 3.97,
+    "under25": 2.58
+   }
+  },
+  {
+   "casa": "Gaziantep",
+   "data": "2026-12-14",
+   "fuori": "Besiktas",
+   "gol": [
+    1,
+    3
+   ],
+   "ora": "17:00",
+   "quote": {
+    "casa": 5.85,
+    "fuori": 1.44,
+    "over25": 1.48,
+    "pari": 4.55,
+    "under25": 2.51
    }
   }
  ],

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "SP1",
  "nome": "La Liga",
  "paese": "Spagna",
@@ -2586,6 +2586,176 @@
     "over25": 2.06,
     "pari": 3.23,
     "under25": 1.72
+   }
+  },
+  {
+   "casa": "Elche",
+   "data": "2026-12-11",
+   "fuori": "Sevilla",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 3.84,
+    "fuori": 1.94,
+    "over25": 1.89,
+    "pari": 3.49,
+    "under25": 1.85
+   }
+  },
+  {
+   "casa": "Levante",
+   "data": "2026-12-12",
+   "fuori": "Alaves",
+   "gol": [
+    3,
+    3
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 2.59,
+    "fuori": 2.61,
+    "over25": 1.79,
+    "pari": 3.38,
+    "under25": 1.95
+   }
+  },
+  {
+   "casa": "Villarreal",
+   "data": "2026-12-12",
+   "fuori": "Vallecano",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "15:15",
+   "quote": {
+    "casa": 1.63,
+    "fuori": 4.71,
+    "over25": 1.5,
+    "pari": 4.19,
+    "under25": 2.51
+   }
+  },
+  {
+   "casa": "Malaga",
+   "data": "2026-12-12",
+   "fuori": "Barcelona",
+   "gol": [
+    0,
+    6
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 15.69,
+    "fuori": 1.12,
+    "over25": 1.19,
+    "pari": 9.74,
+    "under25": 4.46
+   }
+  },
+  {
+   "casa": "Betis",
+   "data": "2026-12-12",
+   "fuori": "Santander",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 1.41,
+    "fuori": 5.95,
+    "over25": 1.25,
+    "pari": 5.28,
+    "under25": 3.73
+   }
+  },
+  {
+   "casa": "Ath Madrid",
+   "data": "2026-12-13",
+   "fuori": "Valencia",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 1.37,
+    "fuori": 8.15,
+    "over25": 1.77,
+    "pari": 4.77,
+    "under25": 1.98
+   }
+  },
+  {
+   "casa": "La Coruna",
+   "data": "2026-12-13",
+   "fuori": "Ath Bilbao",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "15:15",
+   "quote": {
+    "casa": 3.43,
+    "fuori": 2.11,
+    "over25": 1.96,
+    "pari": 3.3,
+    "under25": 1.78
+   }
+  },
+  {
+   "casa": "Sociedad",
+   "data": "2026-12-13",
+   "fuori": "Getafe",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 1.6,
+    "fuori": 5.24,
+    "over25": 1.65,
+    "pari": 4.0,
+    "under25": 2.16
+   }
+  },
+  {
+   "casa": "Real Madrid",
+   "data": "2026-12-13",
+   "fuori": "Osasuna",
+   "gol": [
+    5,
+    0
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 1.13,
+    "fuori": 16.0,
+    "over25": 1.25,
+    "pari": 9.05,
+    "under25": 3.7
+   }
+  },
+  {
+   "casa": "Espanol",
+   "data": "2026-12-14",
+   "fuori": "Celta",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 2.86,
+    "fuori": 2.49,
+    "over25": 2.02,
+    "pari": 3.2,
+    "under25": 1.74
    }
   }
  ],

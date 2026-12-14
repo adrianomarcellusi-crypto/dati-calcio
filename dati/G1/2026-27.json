@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13 20:10 UTC",
+ "aggiornato": "2026-12-14 23:06 UTC",
  "codice": "G1",
  "nome": "Super League",
  "paese": "Grecia",
@@ -1515,6 +1515,125 @@
     "over25": 2.31,
     "pari": 3.02,
     "under25": 1.55
+   }
+  },
+  {
+   "casa": "Kalamata",
+   "data": "2026-12-12",
+   "fuori": "Panetolikos",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.01,
+    "fuori": 3.7,
+    "over25": 2.1,
+    "pari": 3.07,
+    "under25": 1.66
+   }
+  },
+  {
+   "casa": "Iraklis",
+   "data": "2026-12-12",
+   "fuori": "Aris",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "15:30",
+   "quote": {
+    "casa": 3.0,
+    "fuori": 2.35,
+    "over25": 2.34,
+    "pari": 2.97,
+    "under25": 1.53
+   }
+  },
+  {
+   "casa": "Levadeiakos",
+   "data": "2026-12-12",
+   "fuori": "Asteras Tripolis",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "16:30",
+   "quote": {
+    "casa": 2.05,
+    "fuori": 3.56,
+    "over25": 2.24,
+    "pari": 3.05,
+    "under25": 1.59
+   }
+  },
+  {
+   "casa": "Atromitos",
+   "data": "2026-12-13",
+   "fuori": "Olympiakos",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 6.64,
+    "fuori": 1.41,
+    "over25": 1.8,
+    "pari": 4.23,
+    "under25": 1.91
+   }
+  },
+  {
+   "casa": "AEK",
+   "data": "2026-12-13",
+   "fuori": "Volos NFC",
+   "gol": [
+    4,
+    0
+   ],
+   "ora": "17:00",
+   "quote": {
+    "casa": 1.13,
+    "fuori": 13.71,
+    "over25": 1.38,
+    "pari": 7.41,
+    "under25": 2.83
+   }
+  },
+  {
+   "casa": "PAOK",
+   "data": "2026-12-13",
+   "fuori": "Panathinaikos",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 2.68,
+    "fuori": 2.43,
+    "over25": 1.87,
+    "pari": 3.22,
+    "under25": 1.84
+   }
+  },
+  {
+   "casa": "Kifisia",
+   "data": "2026-12-14",
+   "fuori": "OFI Crete",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "17:00",
+   "quote": {
+    "casa": 1.95,
+    "fuori": 3.65,
+    "over25": 2.03,
+    "pari": 3.24,
+    "under25": 1.71
    }
   }
  ],
