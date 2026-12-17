@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16 16:11 UTC",
+ "aggiornato": "2026-12-17 11:50 UTC",
  "codice": "SC1",
  "nome": "Championship",
  "paese": "Scozia",
@@ -1498,6 +1498,23 @@
     "over25": 1.95,
     "pari": 3.83,
     "under25": 1.76
+   }
+  },
+  {
+   "casa": "Dunfermline",
+   "data": "2026-12-15",
+   "fuori": "Morton",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 1.24,
+    "fuori": 9.26,
+    "over25": 1.53,
+    "pari": 5.38,
+    "under25": 2.33
    }
   }
  ],

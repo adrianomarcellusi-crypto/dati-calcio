@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16 16:11 UTC",
+ "aggiornato": "2026-12-17 11:50 UTC",
  "codice": "G1",
  "nome": "Super League",
  "paese": "Grecia",
@@ -1634,6 +1634,23 @@
     "over25": 2.03,
     "pari": 3.24,
     "under25": 1.71
+   }
+  },
+  {
+   "casa": "Atromitos",
+   "data": "2026-12-16",
+   "fuori": "AEK",
+   "gol": [
+    0,
+    3
+   ],
+   "ora": "17:00",
+   "quote": {
+    "casa": 1.38,
+    "fuori": 5.0,
+    "over25": 1.72,
+    "pari": 7.8,
+    "under25": 2.32
    }
   }
  ],

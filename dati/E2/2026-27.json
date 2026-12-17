@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16 16:11 UTC",
+ "aggiornato": "2026-12-17 11:50 UTC",
  "codice": "E2",
  "nome": "League One",
  "paese": "Inghilterra",
@@ -3674,6 +3674,57 @@
     "over25": 1.44,
     "pari": 3.82,
     "under25": 2.64
+   }
+  },
+  {
+   "casa": "Barnsley",
+   "data": "2026-12-15",
+   "fuori": "Milton Keynes Dons",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 3.42,
+    "fuori": 1.96,
+    "over25": 1.52,
+    "pari": 3.77,
+    "under25": 2.4
+   }
+  },
+  {
+   "casa": "Doncaster",
+   "data": "2026-12-15",
+   "fuori": "Oxford",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.91,
+    "fuori": 2.27,
+    "over25": 1.79,
+    "pari": 3.46,
+    "under25": 1.94
+   }
+  },
+  {
+   "casa": "Peterboro",
+   "data": "2026-12-15",
+   "fuori": "Notts County",
+   "gol": [
+    1,
+    4
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.67,
+    "fuori": 2.51,
+    "over25": 1.92,
+    "pari": 3.33,
+    "under25": 1.81
    }
   }
  ],
