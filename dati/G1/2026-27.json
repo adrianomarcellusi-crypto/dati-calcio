@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19 10:55 UTC",
+ "aggiornato": "2026-12-20 10:59 UTC",
  "codice": "G1",
  "nome": "Super League",
  "paese": "Grecia",
@@ -1646,11 +1646,11 @@
    ],
    "ora": "17:00",
    "quote": {
-    "casa": 1.38,
-    "fuori": 5.0,
-    "over25": 1.72,
-    "pari": 7.8,
-    "under25": 2.32
+    "casa": 6.57,
+    "fuori": 1.38,
+    "over25": 1.62,
+    "pari": 4.53,
+    "under25": 2.16
    }
   }
  ],
