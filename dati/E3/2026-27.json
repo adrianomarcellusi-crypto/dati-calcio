@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21 13:23 UTC",
+ "aggiornato": "2026-12-22 12:53 UTC",
  "codice": "E3",
  "nome": "League Two",
  "paese": "Inghilterra",
@@ -3844,6 +3844,210 @@
     "over25": 1.98,
     "pari": 3.34,
     "under25": 1.75
+   }
+  },
+  {
+   "casa": "Crewe",
+   "data": "2026-12-17",
+   "fuori": "Salford",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 3.21,
+    "fuori": 2.09,
+    "over25": 1.75,
+    "pari": 3.47,
+    "under25": 1.97
+   }
+  },
+  {
+   "casa": "Northampton",
+   "data": "2026-12-19",
+   "fuori": "Exeter",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "12:30",
+   "quote": {
+    "casa": 2.21,
+    "fuori": 3.21,
+    "over25": 2.11,
+    "pari": 3.18,
+    "under25": 1.66
+   }
+  },
+  {
+   "casa": "Accrington",
+   "data": "2026-12-19",
+   "fuori": "Chesterfield",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 3.54,
+    "fuori": 1.97,
+    "over25": 1.81,
+    "pari": 3.45,
+    "under25": 1.9
+   }
+  },
+  {
+   "casa": "Gillingham",
+   "data": "2026-12-19",
+   "fuori": "Cheltenham",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.8,
+    "fuori": 4.17,
+    "over25": 1.81,
+    "pari": 3.56,
+    "under25": 1.91
+   }
+  },
+  {
+   "casa": "Grimsby",
+   "data": "2026-12-19",
+   "fuori": "Barnet",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.11,
+    "fuori": 2.96,
+    "over25": 1.53,
+    "pari": 3.7,
+    "under25": 2.38
+   }
+  },
+  {
+   "casa": "Newport County",
+   "data": "2026-12-19",
+   "fuori": "Oldham",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.19,
+    "fuori": 3.16,
+    "over25": 1.93,
+    "pari": 3.29,
+    "under25": 1.79
+   }
+  },
+  {
+   "casa": "Port Vale",
+   "data": "2026-12-19",
+   "fuori": "Rotherham",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.63,
+    "fuori": 5.02,
+    "over25": 1.84,
+    "pari": 3.79,
+    "under25": 1.87
+   }
+  },
+  {
+   "casa": "Rochdale",
+   "data": "2026-12-19",
+   "fuori": "Bristol Rvs",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 3.08,
+    "fuori": 2.13,
+    "over25": 1.76,
+    "pari": 3.51,
+    "under25": 1.96
+   }
+  },
+  {
+   "casa": "Swindon",
+   "data": "2026-12-19",
+   "fuori": "Tranmere",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.73,
+    "fuori": 2.33,
+    "over25": 1.62,
+    "pari": 3.53,
+    "under25": 2.19
+   }
+  },
+  {
+   "casa": "Walsall",
+   "data": "2026-12-19",
+   "fuori": "Shrewsbury",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.75,
+    "fuori": 4.1,
+    "over25": 1.63,
+    "pari": 3.8,
+    "under25": 2.17
+   }
+  },
+  {
+   "casa": "York",
+   "data": "2026-12-19",
+   "fuori": "Crawley Town",
+   "gol": [
+    4,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.42,
+    "fuori": 5.97,
+    "over25": 1.41,
+    "pari": 4.84,
+    "under25": 2.71
+   }
+  },
+  {
+   "casa": "Colchester",
+   "data": "2026-12-20",
+   "fuori": "Fleetwood Town",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "13:00",
+   "quote": {
+    "casa": 2.93,
+    "fuori": 2.3,
+    "over25": 1.85,
+    "pari": 3.31,
+    "under25": 1.86
    }
   }
  ],

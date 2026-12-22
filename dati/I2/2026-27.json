@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21 13:23 UTC",
+ "aggiornato": "2026-12-22 12:53 UTC",
  "codice": "I2",
  "nome": "Serie B",
  "paese": "Italia",
@@ -2892,6 +2892,176 @@
     "over25": 1.66,
     "pari": 4.21,
     "under25": 2.1
+   }
+  },
+  {
+   "casa": "Verona",
+   "data": "2026-12-18",
+   "fuori": "Cremonese",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 1.85,
+    "fuori": 3.99,
+    "over25": 1.82,
+    "pari": 3.37,
+    "under25": 1.9
+   }
+  },
+  {
+   "casa": "Benevento",
+   "data": "2026-12-19",
+   "fuori": "Pisa",
+   "gol": [
+    4,
+    1
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 2.26,
+    "fuori": 2.89,
+    "over25": 1.68,
+    "pari": 3.36,
+    "under25": 2.06
+   }
+  },
+  {
+   "casa": "Carrarese",
+   "data": "2026-12-19",
+   "fuori": "Avellino",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 1.96,
+    "fuori": 3.67,
+    "over25": 1.85,
+    "pari": 3.24,
+    "under25": 1.86
+   }
+  },
+  {
+   "casa": "Juve Stabia",
+   "data": "2026-12-19",
+   "fuori": "Mantova",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 2.92,
+    "fuori": 2.25,
+    "over25": 1.7,
+    "pari": 3.29,
+    "under25": 2.05
+   }
+  },
+  {
+   "casa": "Padova",
+   "data": "2026-12-19",
+   "fuori": "Cesena",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 2.81,
+    "fuori": 2.39,
+    "over25": 1.88,
+    "pari": 3.15,
+    "under25": 1.84
+   }
+  },
+  {
+   "casa": "Vicenza",
+   "data": "2026-12-19",
+   "fuori": "Sudtirol",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 2.94,
+    "fuori": 2.38,
+    "over25": 2.12,
+    "pari": 3.02,
+    "under25": 1.65
+   }
+  },
+  {
+   "casa": "Empoli",
+   "data": "2026-12-19",
+   "fuori": "Sampdoria",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "16:15",
+   "quote": {
+    "casa": 3.54,
+    "fuori": 2.04,
+    "over25": 2.01,
+    "pari": 3.16,
+    "under25": 1.72
+   }
+  },
+  {
+   "casa": "Ascoli",
+   "data": "2026-12-19",
+   "fuori": "Modena",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "18:30",
+   "quote": {
+    "casa": 3.41,
+    "fuori": 2.0,
+    "over25": 1.71,
+    "pari": 3.34,
+    "under25": 2.03
+   }
+  },
+  {
+   "casa": "Catanzaro",
+   "data": "2026-12-20",
+   "fuori": "Arezzo",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "14:00",
+   "quote": {
+    "casa": 1.74,
+    "fuori": 4.4,
+    "over25": 1.86,
+    "pari": 3.46,
+    "under25": 1.84
+   }
+  },
+  {
+   "casa": "Palermo",
+   "data": "2026-12-20",
+   "fuori": "Virtus Entella",
+   "gol": [
+    5,
+    0
+   ],
+   "ora": "16:15",
+   "quote": {
+    "casa": 1.33,
+    "fuori": 7.61,
+    "over25": 1.57,
+    "pari": 4.79,
+    "under25": 2.27
    }
   }
  ],

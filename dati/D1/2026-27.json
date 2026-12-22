@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21 13:23 UTC",
+ "aggiornato": "2026-12-22 12:53 UTC",
  "codice": "D1",
  "nome": "Bundesliga",
  "paese": "Germania",
@@ -1991,6 +1991,159 @@
     "over25": 1.37,
     "pari": 4.02,
     "under25": 2.95
+   }
+  },
+  {
+   "casa": "Bayern Munich",
+   "data": "2026-12-18",
+   "fuori": "Werder Bremen",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "19:30",
+   "quote": {
+    "casa": 1.23,
+    "fuori": 8.98,
+    "over25": 1.18,
+    "pari": 6.89,
+    "under25": 4.55
+   }
+  },
+  {
+   "casa": "Augsburg",
+   "data": "2026-12-19",
+   "fuori": "Paderborn",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "14:30",
+   "quote": {
+    "casa": 1.5,
+    "fuori": 5.42,
+    "over25": 1.38,
+    "pari": 4.72,
+    "under25": 2.92
+   }
+  },
+  {
+   "casa": "Elversberg",
+   "data": "2026-12-19",
+   "fuori": "Hamburg",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "14:30",
+   "quote": {
+    "casa": 1.65,
+    "fuori": 4.53,
+    "over25": 1.49,
+    "pari": 4.16,
+    "under25": 2.5
+   }
+  },
+  {
+   "casa": "Leverkusen",
+   "data": "2026-12-19",
+   "fuori": "Ein Frankfurt",
+   "gol": [
+    4,
+    1
+   ],
+   "ora": "14:30",
+   "quote": {
+    "casa": 1.4,
+    "fuori": 5.89,
+    "over25": 1.18,
+    "pari": 5.54,
+    "under25": 4.55
+   }
+  },
+  {
+   "casa": "Mainz",
+   "data": "2026-12-19",
+   "fuori": "FC Koln",
+   "gol": [
+    2,
+    2
+   ],
+   "ora": "14:30",
+   "quote": {
+    "casa": 2.2,
+    "fuori": 2.94,
+    "over25": 1.51,
+    "pari": 3.69,
+    "under25": 2.44
+   }
+  },
+  {
+   "casa": "RB Leipzig",
+   "data": "2026-12-19",
+   "fuori": "Dortmund",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "17:30",
+   "quote": {
+    "casa": 1.84,
+    "fuori": 3.42,
+    "over25": 1.24,
+    "pari": 4.31,
+    "under25": 3.9
+   }
+  },
+  {
+   "casa": "Freiburg",
+   "data": "2026-12-20",
+   "fuori": "Stuttgart",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "14:30",
+   "quote": {
+    "casa": 2.07,
+    "fuori": 3.25,
+    "over25": 1.58,
+    "pari": 3.64,
+    "under25": 2.3
+   }
+  },
+  {
+   "casa": "Union Berlin",
+   "data": "2026-12-20",
+   "fuori": "Hoffenheim",
+   "gol": [
+    1,
+    5
+   ],
+   "ora": "16:30",
+   "quote": {
+    "casa": 4.26,
+    "fuori": 1.67,
+    "over25": 1.36,
+    "pari": 4.32,
+    "under25": 3.01
+   }
+  },
+  {
+   "casa": "Schalke 04",
+   "data": "2026-12-20",
+   "fuori": "M'gladbach",
+   "gol": [
+    2,
+    1
+   ],
+   "ora": "18:30",
+   "quote": {
+    "casa": 2.37,
+    "fuori": 2.78,
+    "over25": 1.6,
+    "pari": 3.55,
+    "under25": 2.26
    }
   }
  ],

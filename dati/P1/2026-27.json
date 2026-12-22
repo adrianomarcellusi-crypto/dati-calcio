@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21 13:23 UTC",
+ "aggiornato": "2026-12-22 12:53 UTC",
  "codice": "P1",
  "nome": "Primeira Liga",
  "paese": "Portogallo",
@@ -2127,6 +2127,125 @@
     "over25": 1.48,
     "pari": 5.01,
     "under25": 2.51
+   }
+  },
+  {
+   "casa": "Alverca",
+   "data": "2026-12-19",
+   "fuori": "Gil Vicente",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "18:00",
+   "quote": {
+    "casa": 2.32,
+    "fuori": 3.14,
+    "over25": 2.18,
+    "pari": 3.07,
+    "under25": 1.63
+   }
+  },
+  {
+   "casa": "Arouca",
+   "data": "2026-12-19",
+   "fuori": "Casa Pia",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:30",
+   "quote": {
+    "casa": 2.18,
+    "fuori": 3.21,
+    "over25": 1.89,
+    "pari": 3.28,
+    "under25": 1.84
+   }
+  },
+  {
+   "casa": "Nacional",
+   "data": "2026-12-20",
+   "fuori": "Moreirense",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "15:30",
+   "quote": {
+    "casa": 2.39,
+    "fuori": 3.11,
+    "over25": 2.35,
+    "pari": 2.99,
+    "under25": 1.54
+   }
+  },
+  {
+   "casa": "Estrela",
+   "data": "2026-12-20",
+   "fuori": "Maritimo",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "18:00",
+   "quote": {
+    "casa": 2.12,
+    "fuori": 3.37,
+    "over25": 1.98,
+    "pari": 3.25,
+    "under25": 1.76
+   }
+  },
+  {
+   "casa": "Santa Clara",
+   "data": "2026-12-20",
+   "fuori": "Guimaraes",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "20:30",
+   "quote": {
+    "casa": 2.61,
+    "fuori": 2.72,
+    "over25": 2.2,
+    "pari": 3.07,
+    "under25": 1.62
+   }
+  },
+  {
+   "casa": "Rio Ave",
+   "data": "2026-12-21",
+   "fuori": "Benfica",
+   "gol": [
+    2,
+    5
+   ],
+   "ora": "18:45",
+   "quote": {
+    "casa": 18.88,
+    "fuori": 1.09,
+    "over25": 1.23,
+    "pari": 9.85,
+    "under25": 3.9
+   }
+  },
+  {
+   "casa": "Famalicao",
+   "data": "2026-12-21",
+   "fuori": "Porto",
+   "gol": [
+    3,
+    4
+   ],
+   "ora": "20:45",
+   "quote": {
+    "casa": 8.02,
+    "fuori": 1.33,
+    "over25": 1.63,
+    "pari": 5.01,
+    "under25": 2.17
    }
   }
  ],

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21 13:23 UTC",
+ "aggiornato": "2026-12-22 12:53 UTC",
  "codice": "N1",
  "nome": "Eredivisie",
  "paese": "Olanda",
@@ -2416,6 +2416,159 @@
     "over25": 1.21,
     "pari": 6.31,
     "under25": 4.04
+   }
+  },
+  {
+   "casa": "Telstar",
+   "data": "2026-12-18",
+   "fuori": "Willem II",
+   "gol": [
+    2,
+    0
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 1.73,
+    "fuori": 4.29,
+    "over25": 1.68,
+    "pari": 3.79,
+    "under25": 2.09
+   }
+  },
+  {
+   "casa": "Excelsior",
+   "data": "2026-12-19",
+   "fuori": "AZ Alkmaar",
+   "gol": [
+    1,
+    3
+   ],
+   "ora": "15:30",
+   "quote": {
+    "casa": 3.56,
+    "fuori": 1.92,
+    "over25": 1.58,
+    "pari": 3.67,
+    "under25": 2.27
+   }
+  },
+  {
+   "casa": "For Sittard",
+   "data": "2026-12-19",
+   "fuori": "Sparta Rotterdam",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "17:45",
+   "quote": {
+    "casa": 2.92,
+    "fuori": 2.29,
+    "over25": 1.71,
+    "pari": 3.4,
+    "under25": 2.05
+   }
+  },
+  {
+   "casa": "Utrecht",
+   "data": "2026-12-19",
+   "fuori": "Heerenveen",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "20:00",
+   "quote": {
+    "casa": 2.85,
+    "fuori": 2.26,
+    "over25": 1.58,
+    "pari": 3.55,
+    "under25": 2.27
+   }
+  },
+  {
+   "casa": "Nijmegen",
+   "data": "2026-12-20",
+   "fuori": "Den Haag",
+   "gol": [
+    3,
+    0
+   ],
+   "ora": "11:15",
+   "quote": {
+    "casa": 1.49,
+    "fuori": 5.27,
+    "over25": 1.35,
+    "pari": 4.68,
+    "under25": 3.06
+   }
+  },
+  {
+   "casa": "Cambuur",
+   "data": "2026-12-20",
+   "fuori": "Groningen",
+   "gol": [
+    1,
+    2
+   ],
+   "ora": "13:30",
+   "quote": {
+    "casa": 2.54,
+    "fuori": 2.36,
+    "over25": 1.31,
+    "pari": 3.86,
+    "under25": 3.31
+   }
+  },
+  {
+   "casa": "Feyenoord",
+   "data": "2026-12-20",
+   "fuori": "Twente",
+   "gol": [
+    1,
+    4
+   ],
+   "ora": "13:30",
+   "quote": {
+    "casa": 1.93,
+    "fuori": 3.37,
+    "over25": 1.42,
+    "pari": 3.86,
+    "under25": 2.72
+   }
+  },
+  {
+   "casa": "Go Ahead Eagles",
+   "data": "2026-12-20",
+   "fuori": "Ajax",
+   "gol": [
+    0,
+    0
+   ],
+   "ora": "15:45",
+   "quote": {
+    "casa": 4.51,
+    "fuori": 1.61,
+    "over25": 1.35,
+    "pari": 4.35,
+    "under25": 2.98
+   }
+  },
+  {
+   "casa": "PSV Eindhoven",
+   "data": "2026-12-20",
+   "fuori": "Zwolle",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "19:00",
+   "quote": {
+    "casa": 1.09,
+    "fuori": 19.31,
+    "over25": 1.18,
+    "pari": 10.39,
+    "under25": 4.48
    }
   }
  ],
