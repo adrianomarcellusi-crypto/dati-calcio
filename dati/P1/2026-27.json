@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23 12:33 UTC",
+ "aggiornato": "2026-12-24 12:41 UTC",
  "codice": "P1",
  "nome": "Primeira Liga",
  "paese": "Portogallo",
@@ -2246,6 +2246,40 @@
     "over25": 1.63,
     "pari": 5.01,
     "under25": 2.17
+   }
+  },
+  {
+   "casa": "Sp Braga",
+   "data": "2026-12-22",
+   "fuori": "Academico Viseu",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "18:45",
+   "quote": {
+    "casa": 1.43,
+    "fuori": 6.17,
+    "over25": 1.52,
+    "pari": 4.65,
+    "under25": 2.41
+   }
+  },
+  {
+   "casa": "Sp Lisbon",
+   "data": "2026-12-22",
+   "fuori": "Estoril",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "20:45",
+   "quote": {
+    "casa": 1.18,
+    "fuori": 11.59,
+    "over25": 1.38,
+    "pari": 7.2,
+    "under25": 2.87
    }
   }
  ],

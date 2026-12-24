@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23 12:33 UTC",
+ "aggiornato": "2026-12-24 12:41 UTC",
  "codice": "E2",
  "nome": "League One",
  "paese": "Inghilterra",
@@ -3929,6 +3929,23 @@
     "over25": 1.59,
     "pari": 3.71,
     "under25": 2.26
+   }
+  },
+  {
+   "casa": "Mansfield",
+   "data": "2026-12-22",
+   "fuori": "Leyton Orient",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "19:45",
+   "quote": {
+    "casa": 2.02,
+    "fuori": 3.39,
+    "over25": 1.67,
+    "pari": 3.54,
+    "under25": 2.11
    }
   }
  ],

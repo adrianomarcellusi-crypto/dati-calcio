@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23 12:33 UTC",
+ "aggiornato": "2026-12-24 12:41 UTC",
  "codice": "G1",
  "nome": "Super League",
  "paese": "Grecia",
@@ -1770,6 +1770,23 @@
     "over25": 1.91,
     "pari": 3.41,
     "under25": 1.8
+   }
+  },
+  {
+   "casa": "Olympiakos",
+   "data": "2026-12-23",
+   "fuori": "AEK",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "18:00",
+   "quote": {
+    "casa": 1.77,
+    "fuori": 4.02,
+    "over25": 1.76,
+    "pari": 3.56,
+    "under25": 1.96
    }
   }
  ],
