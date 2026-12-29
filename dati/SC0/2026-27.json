@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28 14:41 UTC",
+ "aggiornato": "2026-12-29 13:49 UTC",
  "codice": "SC0",
  "nome": "Premiership",
  "paese": "Scozia",
@@ -1889,6 +1889,108 @@
     "over25": 1.42,
     "pari": 4.5,
     "under25": 2.71
+   }
+  },
+  {
+   "casa": "Celtic",
+   "data": "2026-12-26",
+   "fuori": "Motherwell",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.19,
+    "fuori": 11.08,
+    "over25": 1.32,
+    "pari": 7.21,
+    "under25": 3.22
+   }
+  },
+  {
+   "casa": "Dundee",
+   "data": "2026-12-26",
+   "fuori": "St Mirren",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.51,
+    "fuori": 2.67,
+    "over25": 1.85,
+    "pari": 3.31,
+    "under25": 1.89
+   }
+  },
+  {
+   "casa": "Falkirk",
+   "data": "2026-12-26",
+   "fuori": "Dundee United",
+   "gol": [
+    0,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.64,
+    "fuori": 2.41,
+    "over25": 1.56,
+    "pari": 3.6,
+    "under25": 2.33
+   }
+  },
+  {
+   "casa": "St Johnstone",
+   "data": "2026-12-26",
+   "fuori": "Aberdeen",
+   "gol": [
+    2,
+    3
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 2.27,
+    "fuori": 2.88,
+    "over25": 1.68,
+    "pari": 3.5,
+    "under25": 2.11
+   }
+  },
+  {
+   "casa": "Kilmarnock",
+   "data": "2026-12-26",
+   "fuori": "Rangers",
+   "gol": [
+    1,
+    4
+   ],
+   "ora": "17:45",
+   "quote": {
+    "casa": 8.52,
+    "fuori": 1.28,
+    "over25": 1.42,
+    "pari": 5.72,
+    "under25": 2.72
+   }
+  },
+  {
+   "casa": "Hearts",
+   "data": "2026-12-27",
+   "fuori": "Hibernian",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "12:00",
+   "quote": {
+    "casa": 1.53,
+    "fuori": 5.18,
+    "over25": 1.5,
+    "pari": 4.41,
+    "under25": 2.46
    }
   }
  ],

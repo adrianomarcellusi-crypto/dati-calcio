@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28 14:41 UTC",
+ "aggiornato": "2026-12-29 13:49 UTC",
  "codice": "P1",
  "nome": "Primeira Liga",
  "paese": "Portogallo",
@@ -2280,6 +2280,74 @@
     "over25": 1.38,
     "pari": 7.2,
     "under25": 2.87
+   }
+  },
+  {
+   "casa": "Santa Clara",
+   "data": "2026-12-27",
+   "fuori": "Estrela",
+   "gol": [
+    4,
+    0
+   ],
+   "ora": "15:30",
+   "quote": {
+    "casa": 1.89,
+    "fuori": 3.99,
+    "over25": 2.03,
+    "pari": 3.37,
+    "under25": 1.72
+   }
+  },
+  {
+   "casa": "Maritimo",
+   "data": "2026-12-28",
+   "fuori": "Sp Braga",
+   "gol": [
+    0,
+    2
+   ],
+   "ora": "18:00",
+   "quote": {
+    "casa": 5.0,
+    "fuori": 1.62,
+    "over25": 1.74,
+    "pari": 3.9,
+    "under25": 2.0
+   }
+  },
+  {
+   "casa": "Gil Vicente",
+   "data": "2026-12-28",
+   "fuori": "Arouca",
+   "gol": [
+    1,
+    1
+   ],
+   "ora": "18:45",
+   "quote": {
+    "casa": 2.12,
+    "fuori": 3.48,
+    "over25": 2.03,
+    "pari": 3.18,
+    "under25": 1.71
+   }
+  },
+  {
+   "casa": "Porto",
+   "data": "2026-12-28",
+   "fuori": "Nacional",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "20:45",
+   "quote": {
+    "casa": 1.1,
+    "fuori": 18.78,
+    "over25": 1.36,
+    "pari": 9.31,
+    "under25": 2.97
    }
   }
  ],

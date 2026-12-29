@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28 14:41 UTC",
+ "aggiornato": "2026-12-29 13:49 UTC",
  "codice": "SC1",
  "nome": "Championship",
  "paese": "Scozia",
@@ -1634,6 +1634,57 @@
     "over25": 1.8,
     "pari": 3.53,
     "under25": 1.9
+   }
+  },
+  {
+   "casa": "Dunfermline",
+   "data": "2026-12-26",
+   "fuori": "Raith Rvs",
+   "gol": [
+    1,
+    0
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.49,
+    "fuori": 5.91,
+    "over25": 2.0,
+    "pari": 3.79,
+    "under25": 1.73
+   }
+  },
+  {
+   "casa": "Livingston",
+   "data": "2026-12-26",
+   "fuori": "Stenhousemuir",
+   "gol": [
+    3,
+    2
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.32,
+    "fuori": 8.09,
+    "over25": 1.72,
+    "pari": 4.59,
+    "under25": 2.0
+   }
+  },
+  {
+   "casa": "Partick",
+   "data": "2026-12-26",
+   "fuori": "Queens Park",
+   "gol": [
+    3,
+    1
+   ],
+   "ora": "15:00",
+   "quote": {
+    "casa": 1.2,
+    "fuori": 10.56,
+    "over25": 1.5,
+    "pari": 5.88,
+    "under25": 2.42
    }
   }
  ],
